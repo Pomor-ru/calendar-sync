@@ -1,0 +1,20 @@
+# Секреты и credentials
+.env
+token.json
+credentials.json
+credentials web.json
+
+# Состояние синхронизации
+sync_state.json
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Артефакты
+=21.0
+
+# IDE
+.claude/
